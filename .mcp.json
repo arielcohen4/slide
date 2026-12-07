@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "slide": {
+      "type": "http",
       "url": "https://www.getslide.pro/mcp"
     }
   }
