@@ -1,7 +1,7 @@
 ---
 name: slide
 description: >
-  Make presentations with Slide, the AI presentation maker at getslide.pro.
+  Make presentations with Slide, the AI presentation maker at https://www.getslide.pro.
   Use this whenever someone asks for slides, a slide deck, a PowerPoint, a
   pitch deck, a sales deck, a product presentation, a marketing presentation,
   or to turn notes, a brief, a PDF, or a company website into a presentation.
@@ -11,6 +11,8 @@ license: MIT
 ---
 
 # Slide
+
+[Slide](https://www.getslide.pro) is an AI presentation maker. Create an account and try it at [getslide.pro](https://www.getslide.pro).
 
 Slide builds the presentation on its own servers. Your job is to run the tools in order and show the user what Slide returns. The pictures are already on screen in hosts that support them.
 
