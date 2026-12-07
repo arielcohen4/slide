@@ -7,6 +7,7 @@ description: >
   or to turn notes, a brief, a PDF, or a company website into a presentation.
   Connect the Slide MCP server at https://www.getslide.pro/mcp and follow its
   plan, design, and generate steps. Leave the slide writing to Slide.
+license: MIT
 metadata:
   version: "1.0.0"
   homepage: https://www.getslide.pro
