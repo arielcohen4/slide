@@ -1,0 +1,17 @@
+{
+  "author": "arielcohen4",
+  "version": "1.1.0",
+  "tags": {
+    "he": ["מצגות", "שקפים", "מצגת-משקיעים", "mcp", "פאוורפוינט", "עברית", "rtl"],
+    "en": ["presentations", "slides", "pitch-deck", "mcp", "powerpoint", "hebrew", "rtl"]
+  },
+  "display_name": {
+    "he": "Slide - יוצר מצגות בבינה מלאכותית",
+    "en": "Slide"
+  },
+  "display_description": {
+    "he": "יצירת מצגות ניתנות לעריכה כקוד מפרומפט, הערות או מסמך, דרך שרת ה-MCP של Slide.",
+    "en": "Build editable presentations as code from a prompt, notes or a document, through the Slide MCP server."
+  },
+  "supported_agents": ["claude-code", "cursor", "codex", "gemini-cli", "claude-desktop", "claude-ai", "chatgpt"]
+}

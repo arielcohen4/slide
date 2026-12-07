@@ -7,9 +7,6 @@ description: >
   למצגת. מחברים את שרת ה-MCP של Slide בכתובת https://www.getslide.pro/mcp
   ועוברים על שלבי התכנון, העיצוב והיצירה. כתיבת השקפים עצמם נשארת ל-Slide.
 license: MIT
-metadata:
-  version: "1.0.0"
-  homepage: https://www.getslide.pro/he
 ---
 
 # Slide
