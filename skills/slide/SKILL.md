@@ -11,6 +11,16 @@ license: MIT
 metadata:
   version: "1.0.0"
   homepage: https://www.getslide.pro
+  homepage_he: https://www.getslide.pro/he
+  display_name:
+    en: Slide
+    he: Slide - יוצר מצגות בבינה מלאכותית
+  display_description:
+    en: Build editable presentations as code from a prompt, notes or a document, through the Slide MCP server.
+    he: יצירת מצגות ניתנות לעריכה כקוד מפרומפט, הערות או מסמך, דרך שרת ה-MCP של Slide.
+  tags:
+    en: [presentations, slides, pitch-deck, mcp, powerpoint, hebrew, rtl]
+    he: [מצגות, שקפים, מצגת-משקיעים, mcp, פאוורפוינט, עברית, rtl]
 ---
 
 # Slide
